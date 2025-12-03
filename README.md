@@ -30,9 +30,9 @@ Key Features
    - Correlation heatmaps for all numeric stats and key features.
    
     
-3. Machine Learning
+3. Linear Regression 
 
-    Linear Regression model that predicts a player’s goals based on:
+    A Linear Regression model that predicts a player’s goals based on:
    
    - Shots on target
    - Assists
@@ -45,7 +45,7 @@ Key Features
     - Coefficients – effect of each feature on goals.
     - Intercept – predicted goals when all features are 0.
         
-5. Visualizations for ML
+5. Visualizations for Regression
    
     - Scatter plot of predicted vs actual goals.
     - Bar chart showing feature importance based on regression coefficients.
